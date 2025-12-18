@@ -1,0 +1,34 @@
+# Headphone Sync Configuration
+
+# List your YouTube channel URLs here (one per line)
+# You can paste channel URLs directly from your browser!
+# Supported formats:
+#   - https://www.youtube.com/@ChannelName
+#   - https://www.youtube.com/c/ChannelName
+#   - https://www.youtube.com/channel/UCxxxxx
+#   - https://www.youtube.com/feeds/videos.xml?channel_id=UCxxxxx
+channels:
+  - https://www.youtube.com/@AcikBeyin
+  - https://www.youtube.com/@BirazKodBirazKahve
+  - https://www.youtube.com/@CoşkunAralAnlatıyor
+  - https://www.youtube.com/@haruncelikvideo
+  - https://www.youtube.com/c/FarklıDüşünPodcast
+  - https://www.youtube.com/@gercegibul
+  - https://www.youtube.com/@oguz_ergin
+  - https://www.youtube.com/@OMNIBUSLIVE
+  - https://www.youtube.com/@TarikGuney
+  - https://www.youtube.com/@TekeTekBilim
+
+download:
+  directory: "downloads"
+  min_duration_seconds: 300
+  audio_format: "mp3"
+  audio_quality: 0
+  max_per_channel: 5
+
+cookies:
+  browser: "safari"
+
+usb:
+  device_name: "SWIM PRO"
+  target_directory: "Podcasts"
